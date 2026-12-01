@@ -106,6 +106,7 @@ feeds:
         selector: ".timestamp"
         extract: "text"
         format: "YYYY-MM-DD HH:mm:ss"
+        timezone: "Asia/Seoul"   # 목록 시각은 KST — 생략 시 러너(UTC) 기준으로 해석돼 +9시간 미래 날짜가 됨
       views:
         selector: ".hit"
         extract: "number"

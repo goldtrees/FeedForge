@@ -44,6 +44,14 @@ async function runTest(name, fn) {
 (async () => {
   console.log('\n── 더쿠 날짜 파싱 테스트 ──\n');
 
+  await runTest('클리앙: 목록 시각(KST)을 UTC로 변환 — 러너 시간대와 무관', () => {
+    const clienDate = config.feeds.find((f) => f.name === 'clien-all').selectors.date;
+    assert.strictEqual(
+      parseDate('2026-10-09 07:20:15', clienDate.format, clienDate.timezone, NOW),
+      '2026-10-08T22:20:15.000Z'
+    );
+  });
+
   await runTest('오늘 "HH:mm" → KST 오늘 시각', () => {
     assert.strictEqual(parseDate('07:14', dateCfg.format, dateCfg.timezone, NOW), '2026-10-08T22:14:00.000Z');
   });
