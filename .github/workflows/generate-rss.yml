@@ -1,9 +1,9 @@
 name: Generate RSS Feeds
 
 on:
-  # 10분 간격 스케줄 (Public 리포 — Actions 무제한)
+  # 1시간 간격 스케줄 (Public 리포 — Actions 무제한)
   schedule:
-    - cron: '4,14,24,34,44,54 * * * *'
+    - cron: '4 * * * *'
 
   # 수동 트리거
   workflow_dispatch:
