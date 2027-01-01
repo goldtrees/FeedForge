@@ -1,11 +1,11 @@
 {
   "generator": "FeedForge",
-  "generatedAt": "2027-01-01T00:09:06.581Z",
+  "generatedAt": "2027-01-01T06:42:04.529Z",
   "feeds": [
     {
       "name": "theqoo-square",
       "filename": "theqoo-square.xml",
-      "itemCount": 100,
+      "itemCount": 99,
       "status": "ok",
       "error": null
     },
